@@ -18,7 +18,7 @@ import org.json.JSONObject
 import okio.BufferedSource
 
 class InatBox : MainAPI() {
-    private val contentUrl  = "https://dizibox.rest"
+    private val contentUrl  = "https://dizibox.club"
     //private val categoryUrl = "https://dizilab.cfd"
 
     override var name                 = "InatBox"
