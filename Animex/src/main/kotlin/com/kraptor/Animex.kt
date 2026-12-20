@@ -11,7 +11,7 @@ import com.lagradost.cloudstream3.extractors.SibNet
 import com.lagradost.cloudstream3.extractors.YourUpload
 
 class Animex : MainAPI() {
-    override var mainUrl = "https://animex.pro"
+    override var mainUrl = "https://animex.ing"
     override var name = "Animex"
     override val hasMainPage = true
     override var lang = "tr"
@@ -63,7 +63,7 @@ class Animex : MainAPI() {
         val href = if (!rawHref.contains("/animeler/") && !rawHref.contains("/film/")) {
             rawHref
                 .replace(Regex("-\\d+.*"), "") // -sayı- ve sonrasını temizle
-                .replace("https://animex.pro/", "https://animex.pro/animeler/") + "-izle/"
+                .replace("https://animex.ing/", "https://animex.ing/animeler/") + "-izle/"
         } else {
             rawHref
         }
