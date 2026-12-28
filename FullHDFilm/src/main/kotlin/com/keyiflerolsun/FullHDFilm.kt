@@ -16,7 +16,7 @@ import kotlinx.coroutines.launch
 import org.jsoup.nodes.Element
 
 class FullHDFilm : MainAPI() {
-    override var mainUrl              = "https://fullhdfilm.vip"
+    override var mainUrl              = "https://fullhdfilm.org"
     override var name                 = "FullHDFilm"
     override val hasMainPage          = true
     override var lang                 = "tr"
